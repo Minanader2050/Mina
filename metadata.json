@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Stylek AI - Fashion Design Engine",
+  "description": "An advanced AI-powered fashion assistant that analyzes images to generate styling tips and creative wearable designs using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
